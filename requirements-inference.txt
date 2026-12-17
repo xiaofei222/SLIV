@@ -1,0 +1,7 @@
+-r requirements.txt
+# Install CUDA-compatible torch and torchvision separately before this file.
+transformers>=4.57,<5
+accelerate>=1,<2
+huggingface-hub>=0.34,<1
+qwen-vl-utils>=0.0.14
+safetensors>=0.4

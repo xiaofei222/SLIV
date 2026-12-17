@@ -1,0 +1,122 @@
+{
+  "release": "initial-public-core",
+  "date": "2026-12-17",
+  "copied_implementation_and_test_files": [
+    {
+      "path": "src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/constraints/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/constraints/_parser_base.py",
+      "sha256": "a05dc3296862dc88450427632d8e3a00375d8854f123257a8d876fa3c4208be4",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/constraints/anchoring.py",
+      "sha256": "d5bc696ebfdc6757a29246e456ffe44a493cd59b17e083f7d7bc1cf41dca73c5",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/constraints/fragment_rules.py",
+      "sha256": "a9da76e2a7653a63d18915a86c4cc8cf9daaf025a26ce31ceb671a4b3a6be5d3",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/constraints/normalization.py",
+      "sha256": "a6ee54d3178005ed4b1e39ddddec659556619672bcc332894e43c4ddc1d97d34",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/constraints/partial_parser.py",
+      "sha256": "c313a2a21273625d32768f1ff8560cecddbc51614376e7b5b5c20622efd54099",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/constraints/partial_schemas.py",
+      "sha256": "43bcc6418af4bdbe41d2418b148694622d30346819e40cc30172856d42147e70",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/baselines/__init__.py",
+      "sha256": "89ed04a90e5b7de0c983d89bfb5df6b1a8fcf928238c3c30927534443863c24b",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/baselines/whole_expression_verifier.py",
+      "sha256": "7a76b500316800d1bfd5887d403febaabc2a079bd45efaec5d0a0a4360876e7e",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/baselines/whole_expression_views.py",
+      "sha256": "9aeadbf0ce298b9a3c8a3c998ea91fd26a7aeaf6b80da6ad2ac3b065cf416504",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/verification/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/verification/views.py",
+      "sha256": "621d85a86477fad376878eff7cadd4c86a7aa0ed3fe03d4fbb192e75452e0c02",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/mllm/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/mllm/qwen3_vl.py",
+      "sha256": "7a6eef8ad66f6242d2f958c44bc30ed929d4a4e2c8c5d5c6f109196b6f16c11a",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/detector/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/detector/grounding_dino.py",
+      "sha256": "f777f3f12d17bd8a64b200541adb8fd56c3f384d27fc55c42b3a2505f300b89c",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "src/utils/environment.py",
+      "sha256": "cf98604627f1daa400926fe0c4e619a20b20817e99c272c6f29fd3c72929e460",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "scripts/context_robust_v3/c3/crmv.py",
+      "sha256": "2f4bed6c36f73ceeeca87467ac2f73a5bfcc0fa4efbc40c6c4fa05435cd6a647",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "tests/test_crmv.py",
+      "sha256": "166d5c13576927c288e128a8e1d54a09e068678a208a53adfffff20fcbce3873",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "tests/test_partial_parser.py",
+      "sha256": "7e556a9133b63d5883578cf39dd6615293b24770b060185e3a986094eb8442b9",
+      "unchanged_from_source": true
+    },
+    {
+      "path": "tests/test_views.py",
+      "sha256": "61342d6f2645b1b3754dafc14da0e795c06c7d138be769b1fa8f2cc2e68b049f",
+      "unchanged_from_source": true
+    }
+  ],
+  "note": "New packaging files are excluded from this original-source hash list."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "candidate_id": "b1",
+    "detector_rank": 1,
+    "bbox_xyxy": [
+      0,
+      0,
+      20,
+      20
+    ],
+    "z_SOLO": 2.0,
+    "z_C5": 0.0
+  },
+  {
+    "candidate_id": "b2",
+    "detector_rank": 2,
+    "bbox_xyxy": [
+      30,
+      0,
+      50,
+      20
+    ],
+    "z_SOLO": 1.0,
+    "z_C5": 1.5
+  },
+  {
+    "candidate_id": "b3",
+    "detector_rank": 3,
+    "bbox_xyxy": [
+      60,
+      0,
+      80,
+      20
+    ],
+    "z_SOLO": -1.0,
+    "z_C5": -1.0
+  }
+]
